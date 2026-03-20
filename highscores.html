@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Tetris - Highscores</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body data-theme="neon-cyan">
+  <header class="site-header">
+    <h1>Neon Tetris</h1>
+    <nav>
+      <a href="index.html">Start</a>
+      <a href="game.html">Game</a>
+      <a href="highscores.html" class="active">Highscores</a>
+    </nav>
+  </header>
+
+  <main class="panel highscores-panel">
+    <h2>Top Highscores</h2>
+    <ol id="highscoresList"></ol>
+    <div class="actions">
+      <button id="clearScoresBtn" type="button">Clear Highscores</button>
+      <a class="button" href="game.html">Play Again</a>
+    </div>
+  </main>
+
+  <script src="scripts/theme.js"></script>
+  <script src="scripts/highscores.js"></script>
+</body>
+</html>

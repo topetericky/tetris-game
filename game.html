@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Tetris - Game</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body data-theme="neon-cyan">
+  <header class="site-header">
+    <h1>Neon Tetris</h1>
+    <nav>
+      <a href="index.html">Start</a>
+      <a href="game.html" class="active">Game</a>
+      <a href="highscores.html">Highscores</a>
+    </nav>
+  </header>
+
+  <main class="game-layout">
+    <section class="panel game-panel">
+      <canvas id="board" width="300" height="600" aria-label="Tetris board"></canvas>
+    </section>
+
+    <aside class="panel side-panel">
+      <h2>Stats</h2>
+      <p>Score: <span id="score">0</span></p>
+      <p>Lines: <span id="lines">0</span></p>
+      <p>Level: <span id="level">1</span></p>
+
+      <h3>Next Piece</h3>
+      <canvas id="next" width="120" height="120" aria-label="Next piece preview"></canvas>
+
+      <label for="themeSelect">Theme</label>
+      <select id="themeSelect">
+        <option value="neon-cyan">Neon Cyan</option>
+        <option value="neon-magenta">Neon Magenta</option>
+        <option value="neon-lime">Neon Lime</option>
+      </select>
+
+      <div class="actions">
+        <button id="pauseBtn" type="button">Pause</button>
+        <button id="restartBtn" type="button">Restart</button>
+      </div>
+
+      <p id="status" class="status">Press Start or any movement key to play.</p>
+    </aside>
+  </main>
+
+  <script src="scripts/theme.js"></script>
+  <script src="scripts/highscores.js"></script>
+  <script src="scripts/game-core.js"></script>
+  <script src="scripts/game-loop.js"></script>
+  <script src="scripts/game-ui.js"></script>
+  <script src="scripts/input.js"></script>
+</body>
+</html>

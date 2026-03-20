@@ -1,0 +1,133 @@
+:root {
+  --bg: #041016;
+  --panel: #0b1f2a;
+  --text: #d8f8ff;
+  --accent: #00e5ff;
+  --accent-2: #4fffb0;
+  --grid: #113042;
+  --piece-i: #00f5ff;
+  --piece-o: #ffea00;
+  --piece-t: #b700ff;
+  --piece-s: #00ff94;
+  --piece-z: #ff3d81;
+  --piece-j: #4d79ff;
+  --piece-l: #ff9e00;
+}
+
+body[data-theme="neon-magenta"] {
+  --bg: #180717;
+  --panel: #281129;
+  --text: #ffe9ff;
+  --accent: #ff3df2;
+  --accent-2: #8bff46;
+}
+
+body[data-theme="neon-lime"] {
+  --bg: #07190e;
+  --panel: #12291a;
+  --text: #ecffe6;
+  --accent: #8dff2d;
+  --accent-2: #00ffd5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #102838, var(--bg));
+  color: var(--text);
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--accent);
+}
+
+nav {
+  display: flex;
+  gap: 0.75rem;
+}
+
+a,
+button {
+  color: var(--text);
+}
+
+nav a,
+.button,
+button,
+select {
+  border: 1px solid var(--accent);
+  background: transparent;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+nav a.active,
+.button.primary,
+button:hover {
+  background: color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+.panel {
+  max-width: 920px;
+  margin: 2rem auto;
+  padding: 1.25rem;
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--panel) 85%, black);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.game-layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr 300px;
+  max-width: 920px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+#board,
+#next {
+  display: block;
+  background: #050a0f;
+  border: 1px solid var(--accent-2);
+  margin: 0 auto;
+}
+
+.side-panel p {
+  margin: 0.35rem 0;
+}
+
+.status {
+  margin-top: 0.75rem;
+  min-height: 1.5rem;
+  color: var(--accent-2);
+}
+
+#highscoresList {
+  padding-left: 1.25rem;
+}
+
+@media (max-width: 900px) {
+  .game-layout {
+    grid-template-columns: 1fr;
+  }
+}
